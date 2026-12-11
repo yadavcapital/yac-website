@@ -21,6 +21,19 @@
   .step p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
   .step .pill{display:block;text-align:center;font-size:17px;padding:15px 20px}
   .step.last p{margin:0}
+  .pc{display:none;background:var(--well);border:1px solid var(--stroke);border-radius:16px;padding:18px;margin:0 0 8px;gap:18px;align-items:center;grid-template-columns:132px 1fr}
+  .pc svg,.share svg{width:132px;height:132px;display:block;border-radius:8px}
+  .pc p{margin:0;font-size:15.5px}
+  body.desk .pc{display:grid}
+  .share{background:#fff;border:1px solid var(--stroke);border-radius:16px;padding:20px;margin:0 0 24px}
+  main.doc .share h2{font:600 19px/1.3 Inter,system-ui,sans-serif;margin:0 0 6px}
+  .share p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+  .sbtns{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+  .sbtns a,.sbtns button{font:600 16px Inter,system-ui,sans-serif;padding:14px 12px;border-radius:999px;text-align:center;cursor:pointer;text-decoration:none;border:1.5px solid var(--primary)}
+  .wa{background:#1F5C45;color:#fff !important}
+  .cp{background:#fff;color:var(--primary)}
+  .shareqr{display:flex;gap:14px;align-items:center;margin-top:16px}
+  .shareqr p{margin:0;font-size:14.5px}
   [data-l]{display:none}
   body.en [data-l="en"], body.hi [data-l="hi"], body.or [data-l="or"]{display:revert}
 </style>
@@ -46,6 +59,15 @@
   <p class="meta" data-l="hi">YAC शेयर, म्यूचुअल फंड, आपका पोर्टफोलियो और कोई भी वित्तीय दस्तावेज़ आसान भाषा में समझाता है। Google Play पर आने से पहले हम कुछ टेस्टर्स को बुला रहे हैं। बस 2 मिनट लगेंगे।</p>
   <p class="meta" data-l="or">YAC ସେୟାର, ମ୍ୟୁଚୁଆଲ ଫଣ୍ଡ, ଆପଣଙ୍କ ପୋର୍ଟଫୋଲିଓ ଏବଂ ଯେକୌଣସି ଆର୍ଥିକ ଦଲିଲକୁ ସରଳ ଭାଷାରେ ବୁଝାଏ। Google Playରେ ଆସିବା ପୂର୍ବରୁ ଆମେ କିଛି ଟେଷ୍ଟରଙ୍କୁ ଡାକୁଛୁ। କେବଳ 2 ମିନିଟ ଲାଗିବ।</p>
 
+  <div class="pc">
+    <svg viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code for yac.finance/test"><rect width="29" height="29" fill="#fff"/><path fill="#14231C" d="M2 2h7v1h-7zM10 2h3v1h-3zM14 2h3v1h-3zM20 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM10 3h2v1h-2zM13 3h2v1h-2zM16 3h1v1h-1zM20 3h1v1h-1zM26 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM10 4h1v1h-1zM14 4h3v1h-3zM20 4h1v1h-1zM22 4h3v1h-3zM26 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM11 5h1v1h-1zM14 5h2v1h-2zM17 5h2v1h-2zM20 5h1v1h-1zM22 5h3v1h-3zM26 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM10 6h2v1h-2zM13 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h3v1h-3zM26 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM11 7h4v1h-4zM16 7h1v1h-1zM20 7h1v1h-1zM26 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h7v1h-7zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM2 10h1v1h-1zM5 10h10v1h-10zM17 10h3v1h-3zM22 10h1v1h-1zM24 10h3v1h-3zM2 11h3v1h-3zM6 11h1v1h-1zM12 11h1v1h-1zM15 11h3v1h-3zM21 11h5v1h-5zM3 12h1v1h-1zM6 12h7v1h-7zM14 12h2v1h-2zM17 12h1v1h-1zM19 12h5v1h-5zM26 12h1v1h-1zM4 13h4v1h-4zM9 13h2v1h-2zM12 13h1v1h-1zM16 13h2v1h-2zM20 13h1v1h-1zM22 13h5v1h-5zM4 14h1v1h-1zM8 14h3v1h-3zM13 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM26 14h1v1h-1zM2 15h1v1h-1zM4 15h4v1h-4zM10 15h1v1h-1zM14 15h2v1h-2zM17 15h2v1h-2zM22 15h1v1h-1zM25 15h1v1h-1zM2 16h2v1h-2zM5 16h1v1h-1zM8 16h1v1h-1zM11 16h2v1h-2zM15 16h3v1h-3zM20 16h1v1h-1zM22 16h5v1h-5zM2 17h1v1h-1zM5 17h1v1h-1zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h2v1h-2zM21 17h1v1h-1zM23 17h2v1h-2zM26 17h1v1h-1zM2 18h1v1h-1zM4 18h2v1h-2zM7 18h2v1h-2zM11 18h1v1h-1zM13 18h3v1h-3zM18 18h5v1h-5zM24 18h2v1h-2zM10 19h1v1h-1zM12 19h2v1h-2zM18 19h1v1h-1zM22 19h1v1h-1zM24 19h2v1h-2zM2 20h7v1h-7zM10 20h2v1h-2zM14 20h2v1h-2zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM26 20h1v1h-1zM2 21h1v1h-1zM8 21h1v1h-1zM10 21h2v1h-2zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h2v1h-2zM22 21h1v1h-1zM26 21h1v1h-1zM2 22h1v1h-1zM4 22h3v1h-3zM8 22h1v1h-1zM10 22h5v1h-5zM16 22h7v1h-7zM2 23h1v1h-1zM4 23h3v1h-3zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM20 23h1v1h-1zM25 23h2v1h-2zM2 24h1v1h-1zM4 24h3v1h-3zM8 24h1v1h-1zM12 24h5v1h-5zM19 24h1v1h-1zM22 24h5v1h-5zM2 25h1v1h-1zM8 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM21 25h2v1h-2zM24 25h3v1h-3zM2 26h7v1h-7zM10 26h4v1h-4zM18 26h2v1h-2zM23 26h1v1h-1zM26 26h1v1h-1z"/></svg>
+    <div>
+      <p data-l="en"><b>On a computer?</b> YAC is an Android app. Scan this with your Android phone's camera and follow the steps there.</p>
+      <p data-l="hi"><b>कंप्यूटर पर हैं?</b> YAC एक Android ऐप है। अपने Android फ़ोन के कैमरे से यह स्कैन करें और वहीं स्टेप्स पूरे करें।</p>
+      <p data-l="or"><b>କମ୍ପ୍ୟୁଟରରେ ଅଛନ୍ତି କି?</b> YAC ଏକ Android ଆପ। ଆପଣଙ୍କ Android ଫୋନର କ୍ୟାମେରାରେ ଏହା ସ୍କାନ କରନ୍ତୁ ଏବଂ ସେଠାରେ ଷ୍ଟେପ୍ସ ପୂରା କରନ୍ତୁ।</p>
+    </div>
+  </div>
+
   <div class="steps">
     <div class="step">
       <div class="num">1</div>
@@ -68,17 +90,32 @@
         <h2 data-l="en">Become a tester</h2>
         <h2 data-l="hi">टेस्टर बनें</h2>
         <h2 data-l="or">ଟେଷ୍ଟର ହୁଅନ୍ତୁ</h2>
-        <p data-l="en">Tap <b>Become a tester</b>, then <b>Download it on Google Play</b>.</p>
-        <p data-l="hi"><b>Become a tester</b> दबाएँ, फिर <b>Download it on Google Play</b> दबाएँ।</p>
-        <p data-l="or"><b>Become a tester</b> ଦବାନ୍ତୁ, ତା’ପରେ <b>Download it on Google Play</b> ଦବାନ୍ତୁ।</p>
+        <p data-l="en">On the page that opens, tap <b>Become a tester</b>.</p>
+        <p data-l="hi">जो पेज खुले, उसमें <b>Become a tester</b> दबाएँ।</p>
+        <p data-l="or">ଯେଉଁ ପେଜ ଖୋଲିବ, ସେଥିରେ <b>Become a tester</b> ଦବାନ୍ତୁ।</p>
         <a class="pill" href="https://play.google.com/apps/testing/in.yadavcapital.yac" target="_blank" rel="noopener">
           <span data-l="en">Become a tester</span><span data-l="hi">टेस्टर बनें</span><span data-l="or">ଟେଷ୍ଟର ହୁଅନ୍ତୁ</span>
         </a>
       </div>
     </div>
 
-    <div class="step last">
+    <div class="step">
       <div class="num">3</div>
+      <div>
+        <h2 data-l="en">Install YAC</h2>
+        <h2 data-l="hi">YAC इंस्टॉल करें</h2>
+        <h2 data-l="or">YAC ଇନଷ୍ଟଲ କରନ୍ତୁ</h2>
+        <p data-l="en">Google Play opens. Tap <b>Install</b>, then open YAC and sign in with Google.</p>
+        <p data-l="hi">Google Play खुलेगा। <b>Install</b> दबाएँ, फिर YAC खोलें और Google से साइन इन करें।</p>
+        <p data-l="or">Google Play ଖୋଲିବ। <b>Install</b> ଦବାନ୍ତୁ, ତା’ପରେ YAC ଖୋଲି Google ସହ ସାଇନ ଇନ କରନ୍ତୁ।</p>
+        <a class="pill" href="https://play.google.com/store/apps/details?id=in.yadavcapital.yac" target="_blank" rel="noopener">
+          <span data-l="en">Install from Google Play</span><span data-l="hi">Google Play से इंस्टॉल करें</span><span data-l="or">Google Playରୁ ଇନଷ୍ଟଲ କରନ୍ତୁ</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="step last">
+      <div class="num">4</div>
       <div>
         <h2 data-l="en">Keep YAC for 21 days</h2>
         <h2 data-l="hi">YAC को 21 दिन तक रखें</h2>
@@ -91,9 +128,28 @@
   </div>
 
   <div class="short">
-    <p data-l="en"><b>Seeing "not available" on step 2?</b> Make sure you finished step 1 with the same Gmail as your phone, then wait a few minutes and try again.</p>
-    <p data-l="hi"><b>स्टेप 2 पर "not available" दिख रहा है?</b> पक्का करें कि स्टेप 1 फ़ोन वाले Gmail से ही किया है, फिर कुछ मिनट बाद दोबारा कोशिश करें।</p>
-    <p data-l="or"><b>ଷ୍ଟେପ 2ରେ "not available" ଦେଖାଉଛି?</b> ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ଷ୍ଟେପ 1 ଫୋନର ସେହି Gmailରେ କରିଛନ୍ତି, ତା’ପରେ କିଛି ମିନିଟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</p>
+    <p data-l="en"><b>Seeing "not available"?</b> Make sure you did step 1 and step 2 with the same Gmail that's on your phone, then wait a few minutes and try again.</p>
+    <p data-l="hi"><b>"not available" दिख रहा है?</b> पक्का करें कि स्टेप 1 और 2 फ़ोन वाले Gmail से ही किए हैं, फिर कुछ मिनट बाद दोबारा कोशिश करें।</p>
+    <p data-l="or"><b>"not available" ଦେଖାଉଛି?</b> ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ଷ୍ଟେପ 1 ଏବଂ 2 ଫୋନର ସେହି Gmailରେ କରିଛନ୍ତି, ତା’ପରେ କିଛି ମିନିଟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</p>
+  </div>
+
+  <div class="share">
+    <h2 data-l="en">Invite a friend</h2>
+    <h2 data-l="hi">दोस्तों को बुलाएँ</h2>
+    <h2 data-l="or">ସାଙ୍ଗମାନଙ୍କୁ ଡାକନ୍ତୁ</h2>
+    <p data-l="en">Every tester helps YAC reach Google Play sooner. Send this page in one tap.</p>
+    <p data-l="hi">हर टेस्टर YAC को Google Play पर जल्दी लाने में मदद करता है। एक टैप में यह पेज भेजें।</p>
+    <p data-l="or">ପ୍ରତ୍ୟେକ ଟେଷ୍ଟର YAC କୁ ଶୀଘ୍ର Google Playକୁ ଆଣିବାରେ ସାହାଯ୍ୟ କରନ୍ତି। ଗୋଟିଏ ଟ୍ୟାପରେ ଏହି ପେଜ ପଠାନ୍ତୁ।</p>
+    <div class="sbtns">
+      <a class="wa" id="wa" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" class="cp" id="cp"><span data-l="en">Copy link</span><span data-l="hi">लिंक कॉपी करें</span><span data-l="or">ଲିଙ୍କ କପି କରନ୍ତୁ</span></button>
+    </div>
+    <div class="shareqr">
+      <svg viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code for yac.finance/test"><rect width="29" height="29" fill="#fff"/><path fill="#14231C" d="M2 2h7v1h-7zM10 2h3v1h-3zM14 2h3v1h-3zM20 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM10 3h2v1h-2zM13 3h2v1h-2zM16 3h1v1h-1zM20 3h1v1h-1zM26 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM10 4h1v1h-1zM14 4h3v1h-3zM20 4h1v1h-1zM22 4h3v1h-3zM26 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM11 5h1v1h-1zM14 5h2v1h-2zM17 5h2v1h-2zM20 5h1v1h-1zM22 5h3v1h-3zM26 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM10 6h2v1h-2zM13 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h3v1h-3zM26 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM11 7h4v1h-4zM16 7h1v1h-1zM20 7h1v1h-1zM26 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h7v1h-7zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM2 10h1v1h-1zM5 10h10v1h-10zM17 10h3v1h-3zM22 10h1v1h-1zM24 10h3v1h-3zM2 11h3v1h-3zM6 11h1v1h-1zM12 11h1v1h-1zM15 11h3v1h-3zM21 11h5v1h-5zM3 12h1v1h-1zM6 12h7v1h-7zM14 12h2v1h-2zM17 12h1v1h-1zM19 12h5v1h-5zM26 12h1v1h-1zM4 13h4v1h-4zM9 13h2v1h-2zM12 13h1v1h-1zM16 13h2v1h-2zM20 13h1v1h-1zM22 13h5v1h-5zM4 14h1v1h-1zM8 14h3v1h-3zM13 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM26 14h1v1h-1zM2 15h1v1h-1zM4 15h4v1h-4zM10 15h1v1h-1zM14 15h2v1h-2zM17 15h2v1h-2zM22 15h1v1h-1zM25 15h1v1h-1zM2 16h2v1h-2zM5 16h1v1h-1zM8 16h1v1h-1zM11 16h2v1h-2zM15 16h3v1h-3zM20 16h1v1h-1zM22 16h5v1h-5zM2 17h1v1h-1zM5 17h1v1h-1zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h2v1h-2zM21 17h1v1h-1zM23 17h2v1h-2zM26 17h1v1h-1zM2 18h1v1h-1zM4 18h2v1h-2zM7 18h2v1h-2zM11 18h1v1h-1zM13 18h3v1h-3zM18 18h5v1h-5zM24 18h2v1h-2zM10 19h1v1h-1zM12 19h2v1h-2zM18 19h1v1h-1zM22 19h1v1h-1zM24 19h2v1h-2zM2 20h7v1h-7zM10 20h2v1h-2zM14 20h2v1h-2zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM26 20h1v1h-1zM2 21h1v1h-1zM8 21h1v1h-1zM10 21h2v1h-2zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h2v1h-2zM22 21h1v1h-1zM26 21h1v1h-1zM2 22h1v1h-1zM4 22h3v1h-3zM8 22h1v1h-1zM10 22h5v1h-5zM16 22h7v1h-7zM2 23h1v1h-1zM4 23h3v1h-3zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM20 23h1v1h-1zM25 23h2v1h-2zM2 24h1v1h-1zM4 24h3v1h-3zM8 24h1v1h-1zM12 24h5v1h-5zM19 24h1v1h-1zM22 24h5v1h-5zM2 25h1v1h-1zM8 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM21 25h2v1h-2zM24 25h3v1h-3zM2 26h7v1h-7zM10 26h4v1h-4zM18 26h2v1h-2zM23 26h1v1h-1zM26 26h1v1h-1z"/></svg>
+      <p data-l="en">Friend sitting next to you? Let them scan this.</p>
+      <p data-l="hi">दोस्त पास में है? उन्हें यह स्कैन करने दें।</p>
+      <p data-l="or">ସାଙ୍ଗ ପାଖରେ ଅଛନ୍ତି କି? ସେମାନଙ୍କୁ ଏହା ସ୍କାନ କରିବାକୁ ଦିଅନ୍ତୁ।</p>
+    </div>
   </div>
 
   <p data-l="en">Free, no ads, and your portfolio stays on your phone. Feedback: <a href="mailto:yadavcapital.yac@gmail.com">yadavcapital.yac@gmail.com</a></p>
@@ -108,10 +164,27 @@
 <script>
 (function(){
   var btns=document.querySelectorAll('.langs button');
-  function set(l){document.body.className=l;document.documentElement.lang=l==='en'?'en-IN':l;
+  function set(l){var d=document.body.classList.contains('desk');document.body.className=l+(d?' desk':'');document.documentElement.lang=l==='en'?'en-IN':l;
     btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});}
   btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
   var n=(navigator.language||'').slice(0,2); if(n==='hi'||n==='or')set(n);
+  if(!/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent))document.body.classList.add('desk');
+  var URL='https://yac.finance/test';
+  var MSG={
+    en:'Be one of the first to try YAC – Finance in Plain Words. It explains stocks, mutual funds, your portfolio and any financial document in simple language. Join the early testers, it takes 2 minutes: ',
+    hi:'YAC – Finance in Plain Words आज़माने वाले पहले लोगों में शामिल हों। यह शेयर, म्यूचुअल फंड, आपका पोर्टफोलियो और कोई भी वित्तीय दस्तावेज़ आसान भाषा में समझाता है। टेस्टर बनें, बस 2 मिनट लगेंगे: ',
+    or:'YAC – Finance in Plain Words ବ୍ୟବହାର କରୁଥିବା ପ୍ରଥମ ଲୋକଙ୍କ ମଧ୍ୟରେ ରୁହନ୍ତୁ। ଏହା ସେୟାର, ମ୍ୟୁଚୁଆଲ ଫଣ୍ଡ, ଆପଣଙ୍କ ପୋର୍ଟଫୋଲିଓ ଏବଂ ଯେକୌଣସି ଆର୍ଥିକ ଦଲିଲକୁ ସରଳ ଭାଷାରେ ବୁଝାଏ। ଟେଷ୍ଟର ହୁଅନ୍ତୁ, କେବଳ 2 ମିନିଟ ଲାଗିବ: '
+  };
+  function lang(){var c=document.body.classList;return c.contains('hi')?'hi':c.contains('or')?'or':'en';}
+  var wa=document.getElementById('wa');
+  wa.addEventListener('click',function(){wa.href='https://wa.me/?text='+encodeURIComponent(MSG[lang()]+URL);});
+  var cp=document.getElementById('cp');
+  cp.addEventListener('click',function(){
+    var t=MSG[lang()]+URL;
+    function ok(){var o=cp.innerHTML;cp.textContent='\u2713';setTimeout(function(){cp.innerHTML=o},1500);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){prompt('',t)});}
+    else{prompt('',t);}
+  });
 })();
 </script>
 </body>
