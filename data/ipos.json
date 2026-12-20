@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "updated": "2026-12-20",
+  "note": "Facts come from each company's red herring prospectus (RHP), as summarised publicly. Amounts in Rs crore. Income = total income from the restated financials.",
+  "ipos": [
+    {
+      "id": "anjali-labtech",
+      "name": "Anjali LabTech",
+      "sector": "Lab-grown diamonds",
+      "open": "2026-12-18",
+      "close": "2026-12-22",
+      "listing": "2026-12-28",
+      "priceLow": 512,
+      "priceHigh": 539,
+      "lot": 27,
+      "issueCr": 1100,
+      "freshCr": 925,
+      "ofsCr": 175,
+      "promoterPre": 99.53,
+      "promoterPost": 87.37,
+      "pe": 29.03,
+      "mcapCr": 9010,
+      "years": [
+        {"label": "FY24", "income": 227.86, "profit": 90.06, "netWorth": 172.33, "debt": 18.95},
+        {"label": "FY25", "income": 478.48, "profit": 146.79, "netWorth": 318.56, "debt": 111.94},
+        {"label": "FY26", "income": 624.39, "profit": 200.92, "netWorth": 518.96, "debt": 137.83}
+      ],
+      "what": "Anjali grows diamonds in a lab instead of digging them out of the ground. It also builds and sells the machines (called MPCVD machines) that grow these diamonds. It is a young company, started in 2021–22, based in Surat.",
+      "money": "Most of the new money (about Rs 515 crore) will buy and build more diamond-growing machines. Rs 74 crore goes to a new office building in Surat and Rs 75 crore to repay loans. Rs 175 crore goes to existing owners who are selling some shares.",
+      "strengths": [
+        "Income almost tripled in two years, from Rs 228 crore to Rs 624 crore.",
+        "Very high profit: it keeps about Rs 32 of every Rs 100 it earns.",
+        "Loans are small compared to the owners' money in the business."
+      ],
+      "risks": [
+        "Young company with a short track record.",
+        "Its 10 biggest customers bring 60–70% of sales, so losing one hurts.",
+        "The USA is its biggest export market, so US tariffs or trade rules can hurt.",
+        "Selling machines is a big, lumpy part of income that may not repeat every year."
+      ],
+      "flags": 3,
+      "source": "https://www.sebi.gov.in/filings/public-issues.html"
+    },
+    {
+      "id": "carlsberg-india",
+      "name": "Carlsberg India",
+      "sector": "Beer (FMCG)",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "priceLow": 404,
+      "priceHigh": 425,
+      "lot": 35,
+      "issueCr": 3672.8,
+      "freshCr": 0,
+      "ofsCr": 3672.8,
+      "promoterPre": 100,
+      "promoterPost": 85,
+      "pe": 39.94,
+      "mcapCr": 24485.35,
+      "years": [
+        {"label": "FY24", "income": 8022.54, "profit": 321.03, "netWorth": 1823.45, "debt": 24.51},
+        {"label": "FY25", "income": 9018.15, "profit": 437.94, "netWorth": 2261.40, "debt": 33.37},
+        {"label": "FY26", "income": 8814.96, "profit": 534.51, "netWorth": 2149.31, "debt": 0.96}
+      ],
+      "what": "Carlsberg India makes and sells beer: Tuborg, Carlsberg and Kronenbourg 1664. It has seven of its own breweries plus partner factories. Almost all of its money comes from beer.",
+      "money": "None of this money goes to the company. The whole IPO is the Danish parent group selling part of its shares (an 'offer for sale'). After the IPO the parent still owns 85%.",
+      "strengths": [
+        "Big, well-known brands and a wide sales network.",
+        "Almost no loans.",
+        "Profit grew every year, from Rs 321 crore to Rs 535 crore."
+      ],
+      "risks": [
+        "The company gets no money from this IPO; only the owner cashes out.",
+        "One brand (Tuborg) is about 73% of sales, and 7 states make up 91% of sales.",
+        "Income and owners' money dipped in FY26 compared with FY25.",
+        "Many tax and legal cases, and a government notice about alleged company-law lapses."
+      ],
+      "flags": 3,
+      "source": "https://www.sebi.gov.in/filings/public-issues.html"
+    },
+    {
+      "id": "sagar-defence",
+      "name": "Sagar Defence Engineering",
+      "sector": "Defence technology",
+      "open": "2026-12-22",
+      "close": "2026-12-24",
+      "listing": "2026-12-30",
+      "priceLow": 93,
+      "priceHigh": 98,
+      "lot": 153,
+      "issueCr": 3409.29,
+      "freshCr": 1200,
+      "ofsCr": 2212,
+      "promoterPre": 62.27,
+      "promoterPost": 36.16,
+      "pe": 106.52,
+      "mcapCr": 21630.37,
+      "years": [
+        {"label": "FY24", "income": 40.09, "profit": -6.26, "netWorth": -1.44, "debt": 72.21},
+        {"label": "FY25", "income": 119.01, "profit": 30.86, "netWorth": 267.98, "debt": 28.43},
+        {"label": "FY26", "income": 264.95, "profit": 87.90, "netWorth": 451.44, "debt": 54.62}
+      ],
+      "what": "Sagar Defence builds drones and robot boats: machines that work without a person inside, on water, under water, in the air and on land. Its main buyer is the Indian government. It started in 2015 and works from Pune.",
+      "money": "Rs 1,200 crore is new money: about Rs 725 crore for a new factory campus in Andhra Pradesh, Rs 83 crore for new machines in Pune and Rs 170 crore for research. The bigger part, about Rs 2,212 crore, goes to existing owners selling shares.",
+      "strengths": [
+        "Very fast growth: income went from Rs 40 crore to Rs 265 crore in two years.",
+        "Turned from a loss to a healthy profit.",
+        "Orders worth about Rs 890 crore are already in hand."
+      ],
+      "risks": [
+        "Very expensive: the price is over 100 times its yearly profit per share.",
+        "About 97% of sales come from one customer, the Government of India.",
+        "More money goes to selling owners than to the company.",
+        "Cash from daily business was negative in the six months to September 2026."
+      ],
+      "flags": 3,
+      "source": "https://www.sebi.gov.in/filings/public-issues.html"
+    },
+    {
+      "id": "supreet-chemicals",
+      "name": "Supreet Chemicals",
+      "sector": "Specialty chemicals",
+      "open": "2026-12-22",
+      "close": "2026-12-24",
+      "listing": "2026-12-30",
+      "priceLow": 134,
+      "priceHigh": 142,
+      "lot": 105,
+      "issueCr": 400,
+      "freshCr": 400,
+      "ofsCr": 0,
+      "promoterPre": 73.22,
+      "promoterPost": 52.32,
+      "pe": 13.87,
+      "mcapCr": 1400.97,
+      "years": [
+        {"label": "FY24", "income": 243.27, "profit": 25.59, "netWorth": 186.48, "debt": 80.89},
+        {"label": "FY25", "income": 369.15, "profit": 51.92, "netWorth": 237.21, "debt": 200.70},
+        {"label": "FY26", "income": 416.30, "profit": 58.22, "netWorth": 294.19, "debt": 193.35}
+      ],
+      "what": "Supreet makes chemical building blocks that other companies use to make dyes, medicines and farm chemicals. All three of its factories are in Vapi, Gujarat.",
+      "money": "All Rs 400 crore goes to the company: Rs 272.5 crore to build a fourth factory and Rs 65 crore to repay loans. No existing owner is selling.",
+      "strengths": [
+        "Income and profit grew every year.",
+        "Price looks low compared with its profit (about 14 times).",
+        "All the money raised goes into the business, not to sellers."
+      ],
+      "risks": [
+        "All factories are in one town, so one local problem can stop everything.",
+        "A 2022 fire at one factory killed three workers.",
+        "Its latest quarter's profit includes a one-time insurance payment, so it looks better than normal.",
+        "The new factory costs about Rs 464 crore; delays would push back the benefit."
+      ],
+      "flags": 3,
+      "source": "https://www.sebi.gov.in/filings/public-issues.html"
+    },
+    {
+      "id": "krishna-buildspace",
+      "name": "Krishna Buildspace",
+      "sector": "Construction",
+      "open": "2026-12-22",
+      "close": "2026-12-24",
+      "listing": "2026-12-30",
+      "priceLow": 129,
+      "priceHigh": 136,
+      "lot": 110,
+      "issueCr": 134.64,
+      "freshCr": 122.40,
+      "ofsCr": 12.24,
+      "promoterPre": 95.24,
+      "promoterPost": 71.23,
+      "pe": 19.15,
+      "mcapCr": 536.53,
+      "years": [
+        {"label": "FY24", "income": 172.76, "profit": 11.30, "netWorth": 29.80, "debt": 52.17},
+        {"label": "FY25", "income": 184.53, "profit": 15.10, "netWorth": 46.07, "debt": 59.46},
+        {"label": "FY26", "income": 256.90, "profit": 25.08, "netWorth": 81.62, "debt": 77.40}
+      ],
+      "what": "Krishna Buildspace is an Ahmedabad construction company, started in 1995. It designs and builds buildings for government bodies, factories, hospitals and homes.",
+      "money": "Most of the money (about Rs 122 crore) goes to the company: Rs 80 crore for day-to-day running costs and about Rs 5 crore for machines. About Rs 12 crore goes to promoters selling some shares.",
+      "strengths": [
+        "Income and profit grew every year.",
+        "Orders worth about Rs 704 crore are in hand, nearly three years of current sales.",
+        "Reasonable price compared with its profit (about 19 times)."
+      ],
+      "risks": [
+        "Loans are almost as big as the owners' money in the business, and rising.",
+        "Cash from daily business was negative in two of the last three years.",
+        "Its top 10 customers bring about 88% of sales.",
+        "Gujarat put its top contractor registration on hold after a notice."
+      ],
+      "flags": 4,
+      "source": "https://www.sebi.gov.in/filings/public-issues.html"
+    }
+  ]
+}
