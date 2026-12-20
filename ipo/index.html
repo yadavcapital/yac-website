@@ -53,6 +53,9 @@
   .note{border:1px solid var(--stroke);border-radius:16px;padding:14px 16px;color:var(--muted);font-size:14px;line-height:1.5;margin:20px 0 0;background:#fff}
   .back{display:inline-block;margin:0 0 14px;font-weight:600;text-decoration:none}
   .upd{color:#8A958F;font-size:13.5px;margin:16px 4px 0}
+  .pdf{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--stroke);border-radius:18px;padding:14px 16px;margin:14px 0 4px;text-decoration:none;color:var(--text)}
+  .pdf span{flex:none;width:44px;height:52px;border-radius:8px;background:#1F5C45;color:#fff;font:700 12px Inter,system-ui,sans-serif;display:grid;place-items:center}
+  .pdf b{display:block;font-size:16px;line-height:1.3} .pdf i{display:block;font-style:normal;color:var(--muted);font-size:13.5px;line-height:1.4;margin-top:2px}
   .app{background:var(--primary);color:#fff;border-radius:20px;padding:20px;margin:24px 0 0}
   .app a{color:#fff;font-weight:600}
   main.doc h1.t{font-size:40px}
@@ -92,7 +95,7 @@ en:{title:"IPO research",intro:"What each new company does, where your money goe
  use:"Use of money",useR:"{0}% of the IPO goes to the company; founders keep {1}% after it.",warn:"{0} points taken off for risks in the company's own filing (see Things to watch).",na:"Not enough data.",
  disc:"YAC explains facts from each company's filing (RHP) in simple words. This is education, not advice to apply or avoid. Read the RHP and decide for yourself.",rhp:"Read the official filings on SEBI →",
  upd:"IPO list updated {0}",back:"← All IPOs",empty:"No IPOs right now. Check back soon.",err:"Couldn't load the IPO list. Please refresh the page.",engNote:"Company details are in English.",
- app:"Want this on your phone, plus stock, fund and document explanations? <a href=\"/test/\">Try the YAC app →</a>"},
+ pdf:"Download the full IPO research report",pdfsub:"Yadav Capital · December 2026 · 15 pages with charts",app:"Want this on your phone, plus stock, fund and document explanations? <a href=\"/test/\">Try the YAC app →</a>"},
 hi:{title:"IPO रिसर्च",intro:"हर नई कंपनी क्या करती है, आपका पैसा कहाँ जाता है, और आँकड़े कैसे दिखते हैं।",open:"अभी खुले हैं",upcoming:"जल्द खुलेंगे",closed:"हाल ही में बंद",
  s_open:"खुला · {0} को बंद",s_up:"{0} को खुलेगा",s_closed:"बंद",s_listed:"{0} को लिस्ट हुआ",band:"प्राइस बैंड",min:"कम से कम निवेश",lot:"1 लॉट = {0} शेयर",dates:"खुलने की तारीख़",listing:"लिस्टिंग",
  size:"IPO का आकार",value:"कंपनी की वैल्यू",look:"एक नज़र में",score:"YAC स्कोर",scoresub:"आँकड़े कैसे दिखते हैं। अप्लाई करने या न करने की सलाह नहीं।",strong:"मज़बूत आँकड़े",mixed:"मिले-जुले आँकड़े",careful:"सावधान रहें",
@@ -103,7 +106,7 @@ hi:{title:"IPO रिसर्च",intro:"हर नई कंपनी क्�
  use:"पैसे का इस्तेमाल",useR:"IPO का {0}% कंपनी को जाता है; बाद में संस्थापकों के पास {1}% रहता है।",warn:"कंपनी के अपने दस्तावेज़ में बताए जोखिमों के लिए {0} अंक काटे गए।",na:"पूरा डेटा नहीं है।",
  disc:"YAC हर कंपनी के दस्तावेज़ (RHP) के तथ्य आसान शब्दों में बताता है। यह जानकारी है, अप्लाई करने या न करने की सलाह नहीं। RHP पढ़ें और ख़ुद फ़ैसला करें।",rhp:"SEBI पर आधिकारिक दस्तावेज़ पढ़ें →",
  upd:"IPO सूची {0} को अपडेट हुई",back:"← सभी IPO",empty:"अभी कोई IPO नहीं है। जल्द दोबारा देखें।",err:"IPO सूची लोड नहीं हुई। पेज रीफ़्रेश करें।",engNote:"कंपनी की जानकारी अंग्रेज़ी में है।",
- app:"यह अपने फ़ोन पर चाहिए? साथ में शेयर, फंड और दस्तावेज़ की आसान व्याख्या भी। <a href=\"/test/\">YAC ऐप आज़माएँ →</a>"},
+ pdf:"पूरी IPO रिसर्च रिपोर्ट डाउनलोड करें",pdfsub:"Yadav Capital · दिसंबर 2026 · चार्ट के साथ 15 पेज (अंग्रेज़ी)",app:"यह अपने फ़ोन पर चाहिए? साथ में शेयर, फंड और दस्तावेज़ की आसान व्याख्या भी। <a href=\"/test/\">YAC ऐप आज़माएँ →</a>"},
 or:{title:"IPO ଗବେଷଣା",intro:"ପ୍ରତ୍ୟେକ ନୂଆ କମ୍ପାନୀ କ'ଣ କରେ, ଆପଣଙ୍କ ଟଙ୍କା କେଉଁଠି ଯାଏ, ଆଉ ସଂଖ୍ୟା କିପରି ଦେଖାଯାଏ।",open:"ବର୍ତ୍ତମାନ ଖୋଲା",upcoming:"ଶୀଘ୍ର ଖୋଲିବ",closed:"ନିକଟରେ ବନ୍ଦ",
  s_open:"ଖୋଲା · {0} ରେ ବନ୍ଦ",s_up:"{0} ରେ ଖୋଲିବ",s_closed:"ବନ୍ଦ",s_listed:"{0} ରେ ଲିଷ୍ଟ ହେଲା",band:"ମୂଲ୍ୟ ବ୍ୟାଣ୍ଡ",min:"ସର୍ବନିମ୍ନ ନିବେଶ",lot:"1 ଲଟ୍ = {0} ସେୟାର",dates:"ଖୋଲିବା ତାରିଖ",listing:"ଲିଷ୍ଟିଂ",
  size:"IPO ଆକାର",value:"କମ୍ପାନୀର ମୂଲ୍ୟ",look:"ଗୋଟିଏ ନଜରରେ",score:"YAC ସ୍କୋର",scoresub:"ସଂଖ୍ୟା କିପରି ଦେଖାଯାଏ। ଆବେଦନ କରିବା ବା ନକରିବାର ପରାମର୍ଶ ନୁହେଁ।",strong:"ଶକ୍ତିଶାଳୀ ସଂଖ୍ୟା",mixed:"ମିଶ୍ରିତ ସଂଖ୍ୟା",careful:"ସାବଧାନ ରୁହନ୍ତୁ",
@@ -114,7 +117,7 @@ or:{title:"IPO ଗବେଷଣା",intro:"ପ୍ରତ୍ୟେକ ନୂଆ କ
  use:"ଟଙ୍କାର ବ୍ୟବହାର",useR:"IPO ର {0}% କମ୍ପାନୀକୁ ଯାଏ; ପରେ ପ୍ରତିଷ୍ଠାତାଙ୍କ ପାଖରେ {1}% ରହେ।",warn:"କମ୍ପାନୀର ନିଜ ଦସ୍ତାବିଜରେ ଥିବା ବିପଦ ପାଇଁ {0} ଅଙ୍କ କଟାଗଲା।",na:"ଯଥେଷ୍ଟ ତଥ୍ୟ ନାହିଁ।",
  disc:"YAC ପ୍ରତ୍ୟେକ କମ୍ପାନୀର ଦସ୍ତାବିଜ (RHP) ର ତଥ୍ୟ ସହଜ ଭାଷାରେ କହେ। ଏହା ଶିକ୍ଷା, ଆବେଦନ କରିବା ବା ନକରିବାର ପରାମର୍ଶ ନୁହେଁ। RHP ପଢ଼ନ୍ତୁ ଓ ନିଜେ ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",rhp:"SEBI ରେ ସରକାରୀ ଦସ୍ତାବିଜ ପଢ଼ନ୍ତୁ →",
  upd:"IPO ତାଲିକା {0} ରେ ଅପଡେଟ୍",back:"← ସମସ୍ତ IPO",empty:"ବର୍ତ୍ତମାନ କୌଣସି IPO ନାହିଁ।",err:"IPO ତାଲିକା ଲୋଡ୍ ହେଲା ନାହିଁ। ପେଜ୍ ରିଫ୍ରେସ୍ କରନ୍ତୁ।",engNote:"କମ୍ପାନୀ ବିବରଣୀ ଇଂରାଜୀରେ ଅଛି।",
- app:"ଏହା ଫୋନରେ ଚାହୁଁଛନ୍ତି? <a href=\"/test/\">YAC ଆପ୍ ବ୍ୟବହାର କରନ୍ତୁ →</a>"}};
+ pdf:"ସମ୍ପୂର୍ଣ୍ଣ IPO ଗବେଷଣା ରିପୋର୍ଟ ଡାଉନଲୋଡ୍ କରନ୍ତୁ",pdfsub:"Yadav Capital · ଡିସେମ୍ବର 2026 · 15 ପୃଷ୍ଠା (ଇଂରାଜୀ)",app:"ଏହା ଫୋନରେ ଚାହୁଁଛନ୍ତି? <a href=\"/test/\">YAC ଆପ୍ ବ୍ୟବହାର କରନ୍ତୁ →</a>"}};
 var GOOD="#2F7A57",OKAY="#9A6A12",BAD="#C2410C",GBG="#E4F0E8",OBG="#FBF1DC",BBG="#FBE7DD";
 function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
@@ -155,7 +158,8 @@ function pill(st,i){
   if(st==='listed')return'<span class="pill">'+esc(t('s_listed',sd(i.listing)))+'</span>';
   return'<span class="pill">'+esc(t('s_closed'))+'</span>'}
 function list(){
-  var h='<h1 class="t">'+esc(t('title'))+'</h1><p class="intro">'+esc(t('intro'))+'</p>';
+  var h='<h1 class="t">'+esc(t('title'))+'</h1><p class="intro">'+esc(t('intro'))+'</p>'+
+    '<a class="pdf" href="/reports/yac-ipo-research-dec-2026.pdf" target="_blank" rel="noopener"><span>PDF</span><div><b>'+esc(t('pdf'))+' ↓</b><i>'+esc(t('pdfsub'))+'</i></div></a>';
   if(ERR)return h+'<div class="card">'+esc(t('err'))+'</div>';
   var d=today(),groups={open:[],up:[],closed:[]};
   DATA.ipos.forEach(function(i){var s=status(i,d);(groups[s==='listed'?'closed':s]).push([i,s])});
