@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPO research – YAC</title>
+<meta name="description" content="New Indian IPOs explained in plain words: what the company does, where your money goes, the numbers, and a YAC score.">
+<meta name="theme-color" content="#1F5C45">
+<meta property="og:title" content="IPO research in plain words – YAC">
+<meta property="og:description" content="Every new IPO explained simply, with a YAC score out of 100.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .langs{display:flex;gap:8px;margin:0 0 18px}
+  .langs button{font:500 14px Inter,system-ui,sans-serif;padding:7px 14px;border-radius:999px;border:1.5px solid var(--stroke);background:#fff;color:var(--muted);cursor:pointer}
+  .langs button[aria-pressed="true"]{border-color:var(--primary);color:var(--primary);background:var(--well)}
+  .intro{color:var(--muted);font-size:16px;margin:0 0 8px}
+  .sec{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:30px 4px 10px}
+  .card{display:block;background:#fff;border:1px solid var(--stroke);border-radius:20px;padding:18px 18px;margin:0 0 12px;color:var(--text);text-decoration:none}
+  a.card:hover{border-color:#B9CEC1;color:var(--text)}
+  .row{display:flex;align-items:center;gap:14px}
+  .grow{flex:1;min-width:0}
+  .nm{font:600 18px Inter,system-ui,sans-serif;margin:0}
+  .sub{color:var(--muted);font-size:14px;margin:2px 0 0}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+  .pill{font:600 12.5px Inter,system-ui,sans-serif;padding:4px 10px;border-radius:999px;background:#EEF3F0;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;border-top:1px solid var(--stroke);margin:14px 0 0;padding:12px 0 0}
+  .stats.three{grid-template-columns:1fr 1fr}
+  .st small{display:block;color:var(--muted);font-size:13px}
+  .st b{font:600 16px Inter,system-ui,sans-serif}
+  .st i{display:block;font-style:normal;color:var(--muted);font-size:12.5px}
+  .ring{flex:none}
+  .ring text{font-family:Playfair,Georgia,serif}
+  .band{font:700 22px Inter,system-ui,sans-serif;margin:4px 0}
+  .lbl{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .body{font-size:16px;line-height:1.6;margin:0}
+  .bar{height:8px;border-radius:99px;background:#EDF2EF;overflow:hidden;display:flex;margin:10px 0 0}
+  .bar span{display:block;height:100%}
+  .leg{display:flex;align-items:center;gap:10px;font-size:15px;margin:8px 0 0}
+  .dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .callout{background:var(--well);border-radius:14px;padding:12px 14px;margin:14px 0 0;font-size:15px}
+  .callout.bad{background:#FBE7DD}
+  .yr{display:flex;gap:10px;align-items:baseline;margin:14px 0 0;font-size:15px}
+  .yr .y{width:44px;color:var(--muted);font-weight:600}
+  .yr .p{margin-left:auto;font-weight:600}
+  ul.pts{list-style:none;padding:0;margin:0}
+  ul.pts li{position:relative;padding:0 0 0 20px;margin:10px 0 0;font-size:15.5px;line-height:1.5}
+  ul.pts li:before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+  .part{margin:16px 0 0}
+  .part:first-child{margin:0}
+  .part .row b{font-size:15.5px}
+  .part p{color:var(--muted);font-size:14px;margin:6px 0 0}
+  .note{border:1px solid var(--stroke);border-radius:16px;padding:14px 16px;color:var(--muted);font-size:14px;line-height:1.5;margin:20px 0 0;background:#fff}
+  .back{display:inline-block;margin:0 0 14px;font-weight:600;text-decoration:none}
+  .upd{color:#8A958F;font-size:13.5px;margin:16px 4px 0}
+  .app{background:var(--primary);color:#fff;border-radius:20px;padding:20px;margin:24px 0 0}
+  .app a{color:#fff;font-weight:600}
+  main.doc h1.t{font-size:40px}
+  @media (max-width:520px){main.doc h1.t{font-size:32px}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="/" aria-label="YAC home">YAC</a>
+  <nav><a href="/ipo/">IPOs</a><a href="/test/">Try the app</a></nav>
+</div></header>
+
+<main class="doc"><div class="wrap narrow">
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-set="en">English</button>
+    <button type="button" data-set="hi">हिन्दी</button>
+    <button type="button" data-set="or">ଓଡ଼ିଆ</button>
+  </div>
+  <div id="app"><p class="intro">Loading…</p></div>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <nav><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms</a><a href="/contact/">Contact us</a><a href="/delete-account/">Delete account</a></nav>
+  <span>&copy; 2026 Yadav Capital. YAC is a product of Yadav Capital</span>
+</div></footer>
+
+<script>
+(function(){
+var T={
+en:{title:"IPO research",intro:"What each new company does, where your money goes, and how the numbers look.",open:"Open now",upcoming:"Coming soon",closed:"Recently closed",
+ s_open:"Open · closes {0}",s_up:"Opens {0}",s_closed:"Closed",s_listed:"Listed {0}",band:"Price band",min:"Minimum to apply",lot:"1 lot = {0} shares",dates:"Open dates",listing:"Listing",
+ size:"IPO size",value:"Company value",look:"In one look",score:"YAC score",scoresub:"How the numbers look. Not a tip to apply or avoid.",strong:"Strong numbers",mixed:"Mixed numbers",careful:"Be careful",
+ what:"What the company does",money:"Where your money goes",fresh:"To the company (new shares): {0}",ofs:"To owners selling shares: {0}",founders:"Founders own {0}% before the IPO and {1}% after it.",
+ numbers:"The numbers",inc:"Income {0}",prof:"Profit {0}",debtline:"In {0} it had loans of {1} against the owners' own money of {2}.",numnote:"Restated figures from the RHP. Cr = crore.",
+ good:"Good signs",watch:"Things to watch",how:"How the YAC score is made",growth:"Growth",growthR:"Income grew about {0}% a year.",profit:"Profit",profitR:"It keeps about ₹{0} as profit from every ₹100 it earns.",loss:"It made a loss in the latest year.",
+ loans:"Loans",loansR:"Loans are {0}% of the owners' own money in the business.",loansNeg:"Owners' money is below zero, so loans are a big worry.",price:"Price",priceR:"You pay about {0} times its yearly profit per share (P/E). Lower is cheaper.",
+ use:"Use of money",useR:"{0}% of the IPO goes to the company; founders keep {1}% after it.",warn:"{0} points taken off for risks in the company's own filing (see Things to watch).",na:"Not enough data.",
+ disc:"YAC explains facts from each company's filing (RHP) in simple words. This is education, not advice to apply or avoid. Read the RHP and decide for yourself.",rhp:"Read the official filings on SEBI →",
+ upd:"IPO list updated {0}",back:"← All IPOs",empty:"No IPOs right now. Check back soon.",err:"Couldn't load the IPO list. Please refresh the page.",engNote:"Company details are in English.",
+ app:"Want this on your phone, plus stock, fund and document explanations? <a href=\"/test/\">Try the YAC app →</a>"},
+hi:{title:"IPO रिसर्च",intro:"हर नई कंपनी क्या करती है, आपका पैसा कहाँ जाता है, और आँकड़े कैसे दिखते हैं।",open:"अभी खुले हैं",upcoming:"जल्द खुलेंगे",closed:"हाल ही में बंद",
+ s_open:"खुला · {0} को बंद",s_up:"{0} को खुलेगा",s_closed:"बंद",s_listed:"{0} को लिस्ट हुआ",band:"प्राइस बैंड",min:"कम से कम निवेश",lot:"1 लॉट = {0} शेयर",dates:"खुलने की तारीख़",listing:"लिस्टिंग",
+ size:"IPO का आकार",value:"कंपनी की वैल्यू",look:"एक नज़र में",score:"YAC स्कोर",scoresub:"आँकड़े कैसे दिखते हैं। अप्लाई करने या न करने की सलाह नहीं।",strong:"मज़बूत आँकड़े",mixed:"मिले-जुले आँकड़े",careful:"सावधान रहें",
+ what:"कंपनी क्या करती है",money:"आपका पैसा कहाँ जाता है",fresh:"कंपनी को (नए शेयर): {0}",ofs:"शेयर बेचने वाले मालिकों को: {0}",founders:"IPO से पहले संस्थापकों के पास {0}% और बाद में {1}% है।",
+ numbers:"आँकड़े",inc:"आय {0}",prof:"मुनाफ़ा {0}",debtline:"{0} में इस पर {1} का कर्ज़ था, जबकि मालिकों का अपना पैसा {2} था।",numnote:"RHP के आँकड़े। Cr = करोड़।",
+ good:"अच्छे संकेत",watch:"इन बातों पर ध्यान दें",how:"YAC स्कोर कैसे बनता है",growth:"बढ़त",growthR:"आय हर साल लगभग {0}% बढ़ी।",profit:"मुनाफ़ा",profitR:"हर ₹100 की कमाई में से लगभग ₹{0} मुनाफ़ा बचता है।",loss:"पिछले साल इसे घाटा हुआ।",
+ loans:"कर्ज़",loansR:"कर्ज़, मालिकों के अपने पैसे का {0}% है।",loansNeg:"मालिकों का पैसा शून्य से नीचे है, इसलिए कर्ज़ बड़ी चिंता है।",price:"कीमत",priceR:"आप प्रति शेयर सालाना मुनाफ़े का लगभग {0} गुना चुकाते हैं (P/E)। कम मतलब सस्ता।",
+ use:"पैसे का इस्तेमाल",useR:"IPO का {0}% कंपनी को जाता है; बाद में संस्थापकों के पास {1}% रहता है।",warn:"कंपनी के अपने दस्तावेज़ में बताए जोखिमों के लिए {0} अंक काटे गए।",na:"पूरा डेटा नहीं है।",
+ disc:"YAC हर कंपनी के दस्तावेज़ (RHP) के तथ्य आसान शब्दों में बताता है। यह जानकारी है, अप्लाई करने या न करने की सलाह नहीं। RHP पढ़ें और ख़ुद फ़ैसला करें।",rhp:"SEBI पर आधिकारिक दस्तावेज़ पढ़ें →",
+ upd:"IPO सूची {0} को अपडेट हुई",back:"← सभी IPO",empty:"अभी कोई IPO नहीं है। जल्द दोबारा देखें।",err:"IPO सूची लोड नहीं हुई। पेज रीफ़्रेश करें।",engNote:"कंपनी की जानकारी अंग्रेज़ी में है।",
+ app:"यह अपने फ़ोन पर चाहिए? साथ में शेयर, फंड और दस्तावेज़ की आसान व्याख्या भी। <a href=\"/test/\">YAC ऐप आज़माएँ →</a>"},
+or:{title:"IPO ଗବେଷଣା",intro:"ପ୍ରତ୍ୟେକ ନୂଆ କମ୍ପାନୀ କ'ଣ କରେ, ଆପଣଙ୍କ ଟଙ୍କା କେଉଁଠି ଯାଏ, ଆଉ ସଂଖ୍ୟା କିପରି ଦେଖାଯାଏ।",open:"ବର୍ତ୍ତମାନ ଖୋଲା",upcoming:"ଶୀଘ୍ର ଖୋଲିବ",closed:"ନିକଟରେ ବନ୍ଦ",
+ s_open:"ଖୋଲା · {0} ରେ ବନ୍ଦ",s_up:"{0} ରେ ଖୋଲିବ",s_closed:"ବନ୍ଦ",s_listed:"{0} ରେ ଲିଷ୍ଟ ହେଲା",band:"ମୂଲ୍ୟ ବ୍ୟାଣ୍ଡ",min:"ସର୍ବନିମ୍ନ ନିବେଶ",lot:"1 ଲଟ୍ = {0} ସେୟାର",dates:"ଖୋଲିବା ତାରିଖ",listing:"ଲିଷ୍ଟିଂ",
+ size:"IPO ଆକାର",value:"କମ୍ପାନୀର ମୂଲ୍ୟ",look:"ଗୋଟିଏ ନଜରରେ",score:"YAC ସ୍କୋର",scoresub:"ସଂଖ୍ୟା କିପରି ଦେଖାଯାଏ। ଆବେଦନ କରିବା ବା ନକରିବାର ପରାମର୍ଶ ନୁହେଁ।",strong:"ଶକ୍ତିଶାଳୀ ସଂଖ୍ୟା",mixed:"ମିଶ୍ରିତ ସଂଖ୍ୟା",careful:"ସାବଧାନ ରୁହନ୍ତୁ",
+ what:"କମ୍ପାନୀ କ'ଣ କରେ",money:"ଆପଣଙ୍କ ଟଙ୍କା କେଉଁଠି ଯାଏ",fresh:"କମ୍ପାନୀକୁ (ନୂଆ ସେୟାର): {0}",ofs:"ସେୟାର ବିକୁଥିବା ମାଲିକଙ୍କୁ: {0}",founders:"IPO ପୂର୍ବରୁ ପ୍ରତିଷ୍ଠାତାଙ୍କ ପାଖରେ {0}% ଓ ପରେ {1}% ଅଛି।",
+ numbers:"ସଂଖ୍ୟା",inc:"ଆୟ {0}",prof:"ଲାଭ {0}",debtline:"{0} ରେ ଏହାର {1} ଋଣ ଥିଲା, ମାଲିକଙ୍କ ନିଜ ଟଙ୍କା {2} ଥିଲା।",numnote:"RHP ର ସଂଖ୍ୟା। Cr = କୋଟି।",
+ good:"ଭଲ ସଙ୍କେତ",watch:"ଏସବୁ ଉପରେ ଧ୍ୟାନ ଦିଅନ୍ତୁ",how:"YAC ସ୍କୋର କିପରି ତିଆରି ହୁଏ",growth:"ବୃଦ୍ଧି",growthR:"ଆୟ ପ୍ରତି ବର୍ଷ ପ୍ରାୟ {0}% ବଢ଼ିଲା।",profit:"ଲାଭ",profitR:"ପ୍ରତି ₹100 ଆୟରୁ ପ୍ରାୟ ₹{0} ଲାଭ ରହେ।",loss:"ଗତ ବର୍ଷ ଏହାର କ୍ଷତି ହୋଇଥିଲା।",
+ loans:"ଋଣ",loansR:"ଋଣ ମାଲିକଙ୍କ ନିଜ ଟଙ୍କାର {0}%।",loansNeg:"ମାଲିକଙ୍କ ଟଙ୍କା ଶୂନ୍ୟରୁ କମ୍, ତେଣୁ ଋଣ ବଡ଼ ଚିନ୍ତା।",price:"ମୂଲ୍ୟ",priceR:"ଆପଣ ପ୍ରତି ସେୟାର ବାର୍ଷିକ ଲାଭର ପ୍ରାୟ {0} ଗୁଣ ଦିଅନ୍ତି (P/E)। କମ୍ ମାନେ ଶସ୍ତା।",
+ use:"ଟଙ୍କାର ବ୍ୟବହାର",useR:"IPO ର {0}% କମ୍ପାନୀକୁ ଯାଏ; ପରେ ପ୍ରତିଷ୍ଠାତାଙ୍କ ପାଖରେ {1}% ରହେ।",warn:"କମ୍ପାନୀର ନିଜ ଦସ୍ତାବିଜରେ ଥିବା ବିପଦ ପାଇଁ {0} ଅଙ୍କ କଟାଗଲା।",na:"ଯଥେଷ୍ଟ ତଥ୍ୟ ନାହିଁ।",
+ disc:"YAC ପ୍ରତ୍ୟେକ କମ୍ପାନୀର ଦସ୍ତାବିଜ (RHP) ର ତଥ୍ୟ ସହଜ ଭାଷାରେ କହେ। ଏହା ଶିକ୍ଷା, ଆବେଦନ କରିବା ବା ନକରିବାର ପରାମର୍ଶ ନୁହେଁ। RHP ପଢ଼ନ୍ତୁ ଓ ନିଜେ ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",rhp:"SEBI ରେ ସରକାରୀ ଦସ୍ତାବିଜ ପଢ଼ନ୍ତୁ →",
+ upd:"IPO ତାଲିକା {0} ରେ ଅପଡେଟ୍",back:"← ସମସ୍ତ IPO",empty:"ବର୍ତ୍ତମାନ କୌଣସି IPO ନାହିଁ।",err:"IPO ତାଲିକା ଲୋଡ୍ ହେଲା ନାହିଁ। ପେଜ୍ ରିଫ୍ରେସ୍ କରନ୍ତୁ।",engNote:"କମ୍ପାନୀ ବିବରଣୀ ଇଂରାଜୀରେ ଅଛି।",
+ app:"ଏହା ଫୋନରେ ଚାହୁଁଛନ୍ତି? <a href=\"/test/\">YAC ଆପ୍ ବ୍ୟବହାର କରନ୍ତୁ →</a>"}};
+var GOOD="#2F7A57",OKAY="#9A6A12",BAD="#C2410C",GBG="#E4F0E8",OBG="#FBF1DC",BBG="#FBE7DD";
+function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var L=get('yacL','');if(!T[L]){var n=(navigator.language||'').slice(0,2);L=T[n]?n:'en';}
+var DATA=null,ERR=false;
+function t(k){var s=T[L][k]||T.en[k]||'';for(var i=1;i<arguments.length;i++)s=s.split('{'+(i-1)+'}').join(arguments[i]);return s}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function today(){var d=new Date(Date.now()+5.5*3600e3);return d.toISOString().slice(0,10)}
+function status(i,d){if(d<i.open)return'up';if(d<=i.close)return'open';if(i.listing&&d>=i.listing)return'listed';return'closed'}
+var MON={en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
+function sd(iso){if(!iso)return'—';var p=iso.split('-');return(+p[2])+' '+MON.en[+p[1]-1]}
+function inr(v){return '₹'+Math.round(v).toLocaleString('en-IN')}
+function cr(v){if(v==null||isNaN(v))return'—';var a=Math.abs(v);var s=a>=1000?Math.round(a).toLocaleString('en-IN'):(Math.round(a*10)/10).toLocaleString('en-IN');return(v<0?'−₹':'₹')+s+' Cr'}
+function price(i){return i.priceLow&&i.priceLow!==i.priceHigh?'₹'+i.priceLow+'–'+i.priceHigh:'₹'+i.priceHigh}
+function score(i){
+  var y=i.years||[],a=y[0],b=y[y.length-1],parts=[],sum=0,v;
+  var g=(a&&b&&y.length>1&&a.income>0&&b.income>0)?Math.pow(b.income/a.income,1/(y.length-1))-1:NaN;
+  v=isNaN(g)?0:g>=.3?20:g>=.2?15:g>=.1?10:g>=0?5:0;sum+=v;parts.push([t('growth'),isNaN(g)?t('na'):t('growthR',Math.round(g*100)),v]);
+  var m=b&&b.income>0?b.profit/b.income:NaN;
+  v=isNaN(m)||m<=0?0:m>=.2?20:m>=.12?15:m>=.06?10:5;sum+=v;parts.push([t('profit'),isNaN(m)?t('na'):m<=0?t('loss'):t('profitR',Math.round(m*100)),v]);
+  var d=b&&b.netWorth>0?b.debt/b.netWorth:NaN;
+  v=isNaN(d)?0:d<.1?20:d<.3?15:d<.6?10:d<1?5:0;sum+=v;parts.push([t('loans'),isNaN(d)?t('loansNeg'):t('loansR',Math.round(d*100)),v]);
+  var pe=i.pe;v=!(pe>0)?0:pe<15?20:pe<25?15:pe<40?10:pe<60?5:0;sum+=v;parts.push([t('price'),!(pe>0)?t('na'):t('priceR',Math.round(pe)),v]);
+  var f=i.issueCr>0?(i.freshCr||0)/i.issueCr:0,pp=i.promoterPost;
+  v=(f>=.75?12:f>=.4?8:f>0?4:0)+(pp>=50?8:pp>=35?5:2);sum+=v;parts.push([t('use'),t('useR',Math.round(f*100),pp==null?'—':Math.round(pp)),v]);
+  var pen=Math.min(9,3*Math.max(0,i.flags||0)),tot=Math.max(0,Math.min(100,sum-pen));
+  return{total:tot,pen:pen,parts:parts,c:tot>=70?GOOD:tot>=50?OKAY:BAD,bg:tot>=70?GBG:tot>=50?OBG:BBG,band:t(tot>=70?'strong':tot>=50?'mixed':'careful')};
+}
+function ring(s,size){var r=42,c=2*Math.PI*r,len=c*s.total/100;
+  return '<svg class="ring" width="'+size+'" height="'+size+'" viewBox="0 0 100 100" role="img" aria-label="'+esc(t('score'))+' '+s.total+'/100">'+
+  '<circle cx="50" cy="50" r="'+r+'" fill="none" stroke="#E3ECE6" stroke-width="9"/>'+
+  '<circle cx="50" cy="50" r="'+r+'" fill="none" stroke="'+s.c+'" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+len+' '+c+'" transform="rotate(-90 50 50)"/>'+
+  '<text x="50" y="53" text-anchor="middle" font-size="30" font-weight="700" fill="#13241B">'+s.total+'</text>'+
+  '<text x="50" y="70" text-anchor="middle" font-size="11" fill="#5F6B65">/100</text></svg>'}
+function pill(st,i){
+  if(st==='open')return'<span class="pill" style="background:'+GBG+';color:'+GOOD+'">'+esc(t('s_open',sd(i.close)))+'</span>';
+  if(st==='up')return'<span class="pill" style="color:#1F5C45">'+esc(t('s_up',sd(i.open)))+'</span>';
+  if(st==='listed')return'<span class="pill">'+esc(t('s_listed',sd(i.listing)))+'</span>';
+  return'<span class="pill">'+esc(t('s_closed'))+'</span>'}
+function list(){
+  var h='<h1 class="t">'+esc(t('title'))+'</h1><p class="intro">'+esc(t('intro'))+'</p>';
+  if(ERR)return h+'<div class="card">'+esc(t('err'))+'</div>';
+  var d=today(),groups={open:[],up:[],closed:[]};
+  DATA.ipos.forEach(function(i){var s=status(i,d);(groups[s==='listed'?'closed':s]).push([i,s])});
+  [['open','open'],['up','upcoming'],['closed','closed']].forEach(function(g){
+    var arr=groups[g[0]];if(!arr.length)return;
+    arr.sort(function(a,b){return a[0].open<b[0].open?1:-1});
+    h+='<div class="sec">'+esc(t(g[1]))+'</div>';
+    arr.forEach(function(x){var i=x[0],s=score(i);
+      h+='<a class="card" href="#'+encodeURIComponent(i.id)+'"><div class="row"><div class="grow"><p class="nm">'+esc(i.name)+'</p><p class="sub">'+esc(i.sector)+'</p></div>'+ring(s,62)+'</div>'+
+        '<div class="pills">'+pill(x[1],i)+'<span class="pill" style="background:'+s.bg+';color:'+s.c+'">'+esc(s.band)+'</span></div>'+
+        '<div class="stats"><div class="st"><small>'+esc(t('band'))+'</small><b>'+price(i)+'</b></div><div class="st"><small>'+esc(t('min'))+'</small><b>'+inr(i.priceHigh*i.lot)+'</b></div></div></a>'});
+  });
+  if(!DATA.ipos.length)h+='<div class="card">'+esc(t('empty'))+'</div>';
+  if(DATA.updated)h+='<p class="upd">'+esc(t('upd',sd(DATA.updated)))+(L!=='en'?' · '+esc(t('engNote')):'')+'</p>';
+  return h+'<div class="note">'+esc(t('disc'))+'</div><div class="app">'+t('app')+'</div>';
+}
+function detail(i){
+  var s=score(i),last=i.years[i.years.length-1],max=0;i.years.forEach(function(y){max=Math.max(max,Math.abs(y.income))});
+  var h='<a class="back" href="#">'+esc(t('back'))+'</a><h1 class="t">'+esc(i.name)+'</h1><p class="intro">'+esc(i.sector)+'</p>';
+  h+='<div class="card"><div class="row">'+ring(s,104)+'<div class="grow"><div class="lbl">'+esc(t('score'))+'</div><div class="band" style="color:'+s.c+'">'+esc(s.band)+'</div><p class="sub">'+esc(t('scoresub'))+'</p></div></div></div>';
+  h+='<div class="sec">'+esc(t('look'))+'</div><div class="card"><div class="stats" style="border:0;margin:0;padding:0">'+
+    '<div class="st"><small>'+esc(t('band'))+'</small><b>'+price(i)+'</b></div><div class="st"><small>'+esc(t('min'))+'</small><b>'+inr(i.priceHigh*i.lot)+'</b><i>'+esc(t('lot',i.lot))+'</i></div>'+
+    '<div class="st"><small>'+esc(t('dates'))+'</small><b>'+sd(i.open)+' – '+sd(i.close)+'</b></div><div class="st"><small>'+esc(t('listing'))+'</small><b>'+sd(i.listing)+'</b></div>'+
+    '<div class="st"><small>'+esc(t('size'))+'</small><b>'+cr(i.issueCr)+'</b></div><div class="st"><small>'+esc(t('value'))+'</small><b>'+cr(i.mcapCr)+'</b></div></div></div>';
+  h+='<div class="sec">'+esc(t('what'))+'</div><div class="card"><p class="body">'+esc(i.what)+'</p></div>';
+  var tot=(i.freshCr||0)+(i.ofsCr||0);
+  h+='<div class="sec">'+esc(t('money'))+'</div><div class="card">';
+  if(tot>0)h+='<div class="bar"><span style="width:'+(100*(i.freshCr||0)/tot)+'%;background:#1F5C45"></span><span style="width:'+(100*(i.ofsCr||0)/tot)+'%;background:#E0A526"></span></div>'+
+    '<div class="leg"><span class="dot" style="background:#1F5C45"></span>'+esc(t('fresh',cr(i.freshCr||0)))+'</div><div class="leg"><span class="dot" style="background:#E0A526"></span>'+esc(t('ofs',cr(i.ofsCr||0)))+'</div>';
+  h+='<p class="body" style="margin-top:14px">'+esc(i.money)+'</p>';
+  if(i.promoterPre!=null&&i.promoterPost!=null)h+='<div class="callout">'+esc(t('founders',Math.round(i.promoterPre),Math.round(i.promoterPost)))+'</div>';
+  h+='</div><div class="sec">'+esc(t('numbers'))+'</div><div class="card">';
+  i.years.forEach(function(y,n){h+='<div class="yr"'+(n?'':' style="margin:0"')+'><span class="y">'+esc(y.label)+'</span><span>'+esc(t('inc',cr(y.income)))+'</span><span class="p" style="color:'+(y.profit<0?BAD:GOOD)+'">'+esc(t('prof',cr(y.profit)))+'</span></div>'+
+    '<div class="bar" style="height:6px;margin-top:6px"><span style="width:'+(max?100*Math.max(0,y.income)/max:0)+'%;background:#1F5C45;border-radius:99px"></span></div>'});
+  if(last)h+='<p class="sub" style="margin-top:16px">'+esc(t('debtline',last.label,cr(last.debt),cr(last.netWorth)))+'</p>';
+  h+='<p class="sub" style="font-size:12.5px">'+esc(t('numnote'))+'</p></div>';
+  function pts(title,arr,c){if(!arr||!arr.length)return'';return'<div class="sec">'+esc(title)+'</div><div class="card"><ul class="pts" style="--c:'+c+'">'+arr.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'}
+  h+=pts(t('good'),i.strengths,GOOD)+pts(t('watch'),i.risks,BAD);
+  h+='<div class="sec">'+esc(t('how'))+'</div><div class="card">';
+  s.parts.forEach(function(p){var c=p[2]>=15?GOOD:p[2]>=10?OKAY:BAD;
+    h+='<div class="part"><div class="row"><b class="grow">'+esc(p[0])+'</b><b style="color:'+c+'">'+p[2]+'/20</b></div><div class="bar" style="height:6px"><span style="width:'+(p[2]*5)+'%;background:'+c+';border-radius:99px"></span></div><p>'+esc(p[1])+'</p></div>'});
+  if(s.pen)h+='<div class="callout bad">'+esc(t('warn',s.pen))+'</div>';
+  h+='</div><div class="note">'+esc(t('disc'))+(L!=='en'?' '+esc(t('engNote')):'')+'</div>';
+  if(i.source)h+='<p style="margin:16px 4px 0"><a href="'+esc(i.source)+'" rel="noopener" target="_blank">'+esc(t('rhp'))+'</a></p>';
+  return h+'<div class="app">'+t('app')+'</div>';
+}
+function render(){
+  var app=document.getElementById('app');
+  if(!DATA&&!ERR){return}
+  var id=decodeURIComponent(location.hash.slice(1)),ipo=null;
+  if(DATA&&id)DATA.ipos.forEach(function(i){if(i.id===id)ipo=i});
+  app.innerHTML=ipo?detail(ipo):list();
+  document.title=(ipo?ipo.name+' IPO – ':'')+t('title')+' – YAC';
+}
+function lang(l){L=l;put('yacL',l);document.documentElement.lang=l==='en'?'en-IN':l;
+  document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});render()}
+document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){lang(b.dataset.set)}});
+window.addEventListener('hashchange',function(){render();window.scrollTo(0,0)});
+fetch('/data/ipos.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){DATA=j;render()}).catch(function(){ERR=true;render()});
+lang(L);
+})();
+</script>
+</body>
+</html>
